@@ -1,0 +1,61 @@
+{
+  "name": "mark-codee",
+  "version": "1.0.0",
+  "description": "A Markdown editor taking app built with Electron",
+  "license": "MIT",
+  "main": "./out/main/index.js",
+  "author": {
+    "name": "KingYen.",
+    "email": "1696918097@qq.com",
+    "url": "https://www.kingyen.cn"
+  },
+  "scripts": {
+    "format": "prettier --write .",
+    "lint": "eslint . --ext .js,.jsx,.cjs,.mjs,.ts,.tsx,.cts,.mts --fix",
+    "typecheck:node": "tsc --noEmit -p tsconfig.node.json --composite false",
+    "typecheck:web": "tsc --noEmit -p tsconfig.web.json --composite false",
+    "typecheck": "npm run typecheck:node && npm run typecheck:web",
+    "start": "electron-vite preview",
+    "dev": "electron-vite dev",
+    "build": "npm run typecheck && electron-vite build",
+    "postinstall": "electron-builder install-app-deps",
+    "build:win": "npm run build && electron-builder --win --config",
+    "build:mac": "electron-vite build && electron-builder --mac --config",
+    "build:linux": "electron-vite build && electron-builder --linux --config"
+  },
+  "dependencies": {
+    "@electron-toolkit/preload": "^2.0.0",
+    "@electron-toolkit/utils": "^2.0.1",
+    "@mdxeditor/editor": "^1.14.3",
+    "fs-extra": "^11.3.0",
+    "jotai": "^2.12.3"
+  },
+  "devDependencies": {
+    "@electron-toolkit/eslint-config-prettier": "^1.0.1",
+    "@electron-toolkit/eslint-config-ts": "^1.0.1",
+    "@electron-toolkit/tsconfig": "^1.0.1",
+    "@tailwindcss/postcss": "^4.1.4",
+    "@tailwindcss/typography": "^0.5.16",
+    "@types/lodash": "^4.17.16",
+    "@types/node": "^18.19.87",
+    "@types/react": "^18.3.20",
+    "@types/react-dom": "^18.3.6",
+    "@vitejs/plugin-react": "^4.4.1",
+    "clsx": "^2.1.1",
+    "electron": "^25.9.8",
+    "electron-builder": "^24.13.3",
+    "electron-vite": "^1.0.29",
+    "eslint": "^8.57.1",
+    "eslint-plugin-react": "^7.37.5",
+    "lodash": "^4.17.21",
+    "postcss": "^8.5.3",
+    "prettier": "^3.5.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-icons": "^4.12.0",
+    "tailwind-merge": "^2.6.0",
+    "tailwindcss": "^4.1.4",
+    "typescript": "^5.8.3",
+    "vite": "^4.5.13"
+  }
+}
