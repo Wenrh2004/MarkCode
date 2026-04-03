@@ -42,7 +42,7 @@
     "@types/react-dom": "^18.3.6",
     "@vitejs/plugin-react": "^4.4.1",
     "clsx": "^2.1.1",
-    "electron": "^25.9.8",
+    "electron": "^39.8.4",
     "electron-builder": "^24.13.3",
     "electron-vite": "^1.0.29",
     "eslint": "^8.57.1",
